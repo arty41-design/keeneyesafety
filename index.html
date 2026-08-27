@@ -1,3 +1,5 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Keen Eye Safety</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -143,6 +145,14 @@
   .book .tagbook{font-family:"Oswald";text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:600;color:var(--accent)}
   .book h3{font-family:"Oswald";text-transform:uppercase;font-weight:600;font-size:20px;line-height:1.1;margin-top:3px}
   .book p{color:var(--muted);font-size:14.5px;margin-top:8px}
+  .book .cover{cursor:pointer;transition:transform .15s}
+  .book .cover:hover{transform:translateY(-2px)}
+  .book .buy{display:inline-flex;align-items:center;gap:8px;margin-top:14px;text-decoration:none;font-family:"Oswald";font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:13.5px;background:var(--accent);color:var(--accent-ink);padding:9px 15px;border-radius:9px;transition:background .15s,transform .1s}
+  .book .buy:hover{background:var(--accent-strong)}
+  .book .buy:active{transform:translateY(1px)}
+  .book .buy:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .book .buy svg{width:17px;height:17px;flex:none}
+  .book .buy .price{opacity:.85;font-weight:400}
 
   .contact{background:#0C0D10;color:#F3F1EB;border-radius:22px;padding:52px 40px;position:relative;overflow:hidden;margin-top:8px}
   .contact .hz{position:absolute;top:0;left:0;right:0;height:8px;background:repeating-linear-gradient(-45deg,var(--accent) 0 16px,transparent 16px 32px)}
@@ -294,19 +304,27 @@
     <h2 class="title"><span class="es">Lo que enseño, también está escrito</span><span class="en">What I teach is also written down</span></h2>
     <div class="books">
       <article class="book">
-        <div class="cover"><img src="/cr.jpg" alt="Portada de Construir sin riesgo no existe"></div>
+        <a class="cover" href="https://www.amazon.com/dp/B0GPPGT5VV" target="_blank" rel="noopener"><img src="/cr.jpg" alt="Portada de Construir sin riesgo no existe"></a>
         <div>
           <span class="tagbook"><span class="es">Técnico · Seguridad</span><span class="en">Technical · Safety</span></span>
           <h3>Construir sin riesgo no existe</h3>
           <p><span class="es">Gestión técnica y humana del riesgo en empresas constructoras.</span><span class="en">Technical and human management of risk in construction companies.</span></p>
+          <a class="buy" href="https://www.amazon.com/dp/B0GPPGT5VV" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            <span class="es">Comprar en Amazon</span><span class="en">Buy on Amazon</span>
+          </a>
         </div>
       </article>
       <article class="book">
-        <div class="cover"><img src="/mq.jpg" alt="Portada de Me queda poco tiempo"></div>
+        <a class="cover" href="https://www.amazon.com/dp/B0HBNRM46F" target="_blank" rel="noopener"><img src="/mq.jpg" alt="Portada de Me queda poco tiempo"></a>
         <div>
           <span class="tagbook"><span class="es">Desarrollo humano</span><span class="en">Human growth</span></span>
           <h3>Me queda poco tiempo</h3>
           <p><span class="es">Aprende a vivir con propósito antes de que el tiempo se acabe.</span><span class="en">Learn to live with purpose before time runs out.</span></p>
+          <a class="buy" href="https://www.amazon.com/dp/B0HBNRM46F" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            <span class="es">Comprar en Amazon</span><span class="en">Buy on Amazon</span>
+          </a>
         </div>
       </article>
     </div>
